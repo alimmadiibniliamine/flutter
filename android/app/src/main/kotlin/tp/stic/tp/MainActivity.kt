@@ -1,0 +1,5 @@
+package tp.stic.tp
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
